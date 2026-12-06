@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive networking flashcards and quiz for first-year students: OSI model, TCP/IP, ports and subnetting.">
+  <title>Networking Flashcards &amp; Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Networking Flashcards &amp; Quiz</h1>
+    <p>OSI model &middot; TCP/IP &middot; Ports &middot; Subnetting &mdash; for first-year revision</p>
+    <nav class="tabs">
+      <button id="tabCards" class="tab active">Flashcards</button>
+      <button id="tabQuiz" class="tab">Quiz</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Flashcards: click a card to flip it, use the buttons to move on -->
+    <section id="cardsView" class="view">
+      <p class="hint">Click a card to flip it. Use Previous / Next to move through the deck.</p>
+      <div class="card" id="flashcard" tabindex="0">
+        <p class="card-topic" id="cardTopic">OSI Model</p>
+        <p class="card-text" id="cardText">What does OSI stand for?</p>
+        <p class="card-flip-hint">Click to flip</p>
+      </div>
+      <div class="controls">
+        <button id="prevBtn" class="btn btn-outline">&larr; Previous</button>
+        <span id="cardCounter">Card 1 of 12</span>
+        <button id="nextBtn" class="btn btn-primary">Next &rarr;</button>
+      </div>
+      <p class="hint">Tip: try to answer in your head before you flip the card.</p>
+    </section>
+
+    <!-- Quiz: one question at a time, instant feedback, score at the end -->
+    <section id="quizView" class="view hidden">
+      <div id="quizBox">
+        <p id="quizCounter">Question 1 of 8</p>
+        <h2 id="quizQuestion">Question goes here</h2>
+        <div id="quizOptions" class="options"></div>
+        <p id="quizFeedback" class="feedback"></p>
+        <button id="quizNextBtn" class="btn btn-primary hidden">Next question &rarr;</button>
+      </div>
+      <div id="quizResult" class="hidden">
+        <h2>Your score</h2>
+        <p id="quizScore" class="score">0 / 8</p>
+        <p id="quizMessage"></p>
+        <button id="quizRestartBtn" class="btn btn-primary">Try again</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built by Ghulam Mohiuddin &middot; BSc Cybersecurity, APU &middot; HTML, CSS and JavaScript only, no frameworks.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
